@@ -11,4 +11,4 @@ resources:
 images:
   - name: auth
     newName: ghcr.io/ggingggang/svc-auth
-    newTag: f4f78fc2697a676aa332c7659acc45b2673e81bc
+    newTag: 59b400c5e6b2264cabfe6e46fe76ee6635bea6c1
