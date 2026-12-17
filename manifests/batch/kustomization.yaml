@@ -8,4 +8,4 @@ resources:
 images:
   - name: batch
     newName: ghcr.io/ggingggang/svc-batch
-    newTag: 7261ee941376451d58a5a9ea9c916aebab6b1313
+    newTag: 53aba2c8625fa590a5a76155b275a5c4fc7c72ed
