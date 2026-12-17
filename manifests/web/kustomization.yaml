@@ -8,4 +8,4 @@ resources:
 images:
   - name: web
     newName: ghcr.io/ggingggang/svc-web
-    newTag: cfabd8a11f74d7f4c9efddfd0cf54751b03a7fbf
+    newTag: a63a7cd74ab93db5cf0cf451a2328713b38fa896
