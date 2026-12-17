@@ -8,5 +8,5 @@ resources:
 images:
   - name: notify
     newName: ghcr.io/ggingggang/svc-notify
-    newTag: 22fcf63eae3eb0916d5ec9a390d61da87e07d2e1
+    newTag: 049cc6183d49df82da220241297276d01e61bf7d
 
