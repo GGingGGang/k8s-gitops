@@ -9,4 +9,4 @@ resources:
 images:
   - name: core
     newName: ghcr.io/ggingggang/svc-core
-    newTag: bc117d00c859ac7cdf8219196414654c36ff8714
+    newTag: c5a109253402bcf583f195f7435c7bf57a787856
